@@ -1,0 +1,332 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Moka Spreadsheet - Design Reference</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.bunny.net">
+    <link href="https://fonts.bunny.net/css?family=ibm-plex-sans:300,400,500,600,700" rel="stylesheet">
+    <link href="https://fonts.bunny.net/css?family=ibm-plex-mono:400,500,600" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="outerbox" class="p-10" style="max-width: 1200px; margin: 0 auto;">
+        <!-- Header -->
+        <div class="w-full flex justify-between flex-wrap items-center">
+            <div class="logo-title">
+                <span class="logo-icon">M</span>
+                Moka Spreadsheet
+            </div>
+            <div class="search-box">
+                <span class="search-icon">&#x2315;</span>
+                <input type="text" placeholder="Search cells, formulas, docs..." class="search-input">
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- Main Content -->
+        <div class="flex flex-wrap justify-between pt-5 gap-8">
+            <!-- Left Column -->
+            <div style="max-width: 600px; flex: 1;">
+                <p>
+                    Moka is a modern spreadsheet application built for clarity and speed.
+                    Designed with simplicity in mind, it helps you organize data, write formulas,
+                    and collaborate without the bloat.
+                </p>
+
+                <!-- Feature Cards -->
+                <div class="flex flex-wrap gap-4 mt-4" style="max-width: 500px;">
+                    <div class="feature-card feature-blue">
+                        <div class="feature-title">Sheets</div>
+                        <div class="feature-desc">Create and manage multiple sheets</div>
+                    </div>
+                    <div class="feature-card feature-green">
+                        <div class="feature-title">Formulas</div>
+                        <div class="feature-desc">Powerful formula engine</div>
+                    </div>
+                    <div class="feature-card feature-orange">
+                        <div class="feature-title">Import</div>
+                        <div class="feature-desc">CSV, Excel, JSON support</div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="social-links mt-4">
+                    <a href="#" class="social-link github">Docs</a>
+                    <a href="#" class="social-link twitter">Keyboard Shortcuts</a>
+                    <a href="#" class="social-link reddit">Settings</a>
+                </div>
+
+                <h2>Color Palette</h2>
+                <div class="color-grid">
+                    <div class="color-swatch" style="background: var(--bg);">
+                        <span>Background</span>
+                        <code>#F7F7F7</code>
+                    </div>
+                    <div class="color-swatch" style="background: var(--fg); color: white;">
+                        <span>Foreground</span>
+                        <code>#2F3338</code>
+                    </div>
+                    <div class="color-swatch" style="background: var(--blue); color: white;">
+                        <span>Blue</span>
+                        <code>#37A5BE</code>
+                    </div>
+                    <div class="color-swatch" style="background: var(--green); color: white;">
+                        <span>Green</span>
+                        <code>#26A671</code>
+                    </div>
+                    <div class="color-swatch" style="background: var(--orange); color: white;">
+                        <span>Orange</span>
+                        <code>#F27200</code>
+                    </div>
+                    <div class="color-swatch" style="background: var(--yellow);">
+                        <span>Yellow</span>
+                        <code>#EAEDAD</code>
+                    </div>
+                    <div class="color-swatch" style="background: var(--gray-1);">
+                        <span>Gray 1</span>
+                        <code>#EBEBEB</code>
+                    </div>
+                    <div class="color-swatch" style="background: var(--gray-2);">
+                        <span>Gray 2</span>
+                        <code>#D5D5D5</code>
+                    </div>
+                    <div class="color-swatch" style="background: var(--gray-3); color: white;">
+                        <span>Gray 3</span>
+                        <code>#929292</code>
+                    </div>
+                    <div class="color-swatch" style="background: var(--red); color: white;">
+                        <span>Red/Error</span>
+                        <code>#FF3900</code>
+                    </div>
+                </div>
+
+                <h2>Typography</h2>
+                <div class="typography-sample">
+                    <h1>Heading 1 - Sheet Title</h1>
+                    <h2>Heading 2 - Section Header</h2>
+                    <h3>Heading 3 - Subsection</h3>
+                    <p>Body text uses IBM Plex Sans at 15px. Links look <a href="#">like this</a> and are styled with a subtle olive tone.</p>
+                    <p><code>=SUM(A1:A10)</code> - Monospace for formulas and code</p>
+                </div>
+
+                <h2>Buttons</h2>
+                <div class="button-samples">
+                    <button class="btn btn-primary">Primary Action</button>
+                    <button class="btn btn-secondary">Secondary</button>
+                    <button class="btn btn-danger">Delete</button>
+                    <button class="btn btn-ghost">Cancel</button>
+                </div>
+
+                <h2>Form Elements</h2>
+                <div class="form-samples">
+                    <div class="form-group">
+                        <label>Cell Reference</label>
+                        <input type="text" class="input" placeholder="A1:B10">
+                    </div>
+                    <div class="form-group">
+                        <label>Formula</label>
+                        <input type="text" class="input" value="=AVERAGE(C1:C50)">
+                    </div>
+                    <div class="form-group">
+                        <label>Sheet Name</label>
+                        <input type="text" class="input" placeholder="Enter sheet name...">
+                    </div>
+                </div>
+
+                <h2>Spreadsheet Grid</h2>
+                <div class="spreadsheet-preview">
+                    <div class="formula-bar">
+                        <span class="cell-ref">B2</span>
+                        <span class="formula-input">=SUM(B3:B7)</span>
+                    </div>
+                    <table class="sheet-grid">
+                        <thead>
+                            <tr>
+                                <th class="row-header"></th>
+                                <th>A</th>
+                                <th>B</th>
+                                <th>C</th>
+                                <th>D</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="row-header">1</td>
+                                <td>Item</td>
+                                <td>Amount</td>
+                                <td>Category</td>
+                                <td>Date</td>
+                            </tr>
+                            <tr>
+                                <td class="row-header">2</td>
+                                <td>Total</td>
+                                <td class="cell-selected">$1,250</td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td class="row-header">3</td>
+                                <td>Coffee</td>
+                                <td>$4.50</td>
+                                <td>Food</td>
+                                <td>2026-02-01</td>
+                            </tr>
+                            <tr>
+                                <td class="row-header">4</td>
+                                <td>Laptop</td>
+                                <td>$1,200</td>
+                                <td>Equipment</td>
+                                <td>2026-02-02</td>
+                            </tr>
+                            <tr>
+                                <td class="row-header">5</td>
+                                <td>Notebook</td>
+                                <td>$12.00</td>
+                                <td>Supplies</td>
+                                <td>2026-02-03</td>
+                            </tr>
+                            <tr>
+                                <td class="row-header">6</td>
+                                <td>Pen</td>
+                                <td>$3.50</td>
+                                <td>Supplies</td>
+                                <td>2026-02-03</td>
+                            </tr>
+                            <tr>
+                                <td class="row-header">7</td>
+                                <td>Lunch</td>
+                                <td>$30.00</td>
+                                <td>Food</td>
+                                <td>2026-02-04</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+
+            <!-- Right Column - Components Reference -->
+            <div style="min-width: 280px;">
+                <table class="reference-table">
+                    <tr>
+                        <th class="ref-left">Component</th>
+                        <th class="ref-right">Description</th>
+                    </tr>
+                    <tr>
+                        <td class="ref-left">Cell</td>
+                        <td class="ref-right">Basic data unit, editable</td>
+                    </tr>
+                    <tr>
+                        <td class="ref-left">Row Header</td>
+                        <td class="ref-right">Numbered 1, 2, 3...</td>
+                    </tr>
+                    <tr>
+                        <td class="ref-left">Column Header</td>
+                        <td class="ref-right">Labeled A, B, C...</td>
+                    </tr>
+                    <tr>
+                        <td class="ref-left">Formula Bar</td>
+                        <td class="ref-right">Edit cell formulas</td>
+                    </tr>
+                    <tr>
+                        <td class="ref-left">Sheet Tab</td>
+                        <td class="ref-right">Switch between sheets</td>
+                    </tr>
+                    <tr>
+                        <td class="ref-left">Context Menu</td>
+                        <td class="ref-right">Right-click actions</td>
+                    </tr>
+                    <tr>
+                        <td class="ref-left">Selection</td>
+                        <td class="ref-right">Blue border highlight</td>
+                    </tr>
+                    <tr>
+                        <td class="ref-left">Range</td>
+                        <td class="ref-right">Multi-cell selection</td>
+                    </tr>
+                </table>
+
+                <h2 class="mt-5">Sheet Tabs</h2>
+                <div class="sheet-tabs">
+                    <div class="sheet-tab active">Sheet1</div>
+                    <div class="sheet-tab">Data</div>
+                    <div class="sheet-tab">Summary</div>
+                    <div class="sheet-tab add-tab">+</div>
+                </div>
+
+                <h2 class="mt-5">Cell States</h2>
+                <div class="cell-states">
+                    <div class="cell-demo">Default</div>
+                    <div class="cell-demo cell-hover">Hover</div>
+                    <div class="cell-demo cell-editing">Editing</div>
+                    <div class="cell-demo cell-selected-demo">Selected</div>
+                    <div class="cell-demo cell-error">Error</div>
+                    <div class="cell-demo cell-formula">Formula</div>
+                </div>
+
+                <h2 class="mt-5">Icons</h2>
+                <div class="icon-grid">
+                    <div class="icon-item">
+                        <span class="icon">+</span>
+                        <span>Add</span>
+                    </div>
+                    <div class="icon-item">
+                        <span class="icon">&#x2715;</span>
+                        <span>Delete</span>
+                    </div>
+                    <div class="icon-item">
+                        <span class="icon">&#x270E;</span>
+                        <span>Edit</span>
+                    </div>
+                    <div class="icon-item">
+                        <span class="icon">&#x21BB;</span>
+                        <span>Refresh</span>
+                    </div>
+                    <div class="icon-item">
+                        <span class="icon">&#x2193;</span>
+                        <span>Download</span>
+                    </div>
+                    <div class="icon-item">
+                        <span class="icon">&#x2191;</span>
+                        <span>Upload</span>
+                    </div>
+                    <div class="icon-item">
+                        <span class="icon">&#x2699;</span>
+                        <span>Settings</span>
+                    </div>
+                    <div class="icon-item">
+                        <span class="icon">&#x2315;</span>
+                        <span>Search</span>
+                    </div>
+                </div>
+
+                <h2 class="mt-5">Notifications</h2>
+                <div class="notifications">
+                    <div class="notification notification-info">
+                        Sheet saved successfully
+                    </div>
+                    <div class="notification notification-warning">
+                        Cell reference may be circular
+                    </div>
+                    <div class="notification notification-error">
+                        Invalid formula syntax
+                    </div>
+                </div>
+
+                <h2 class="mt-5">Spacing Scale</h2>
+                <div class="spacing-demo">
+                    <div class="space-item"><div class="space-box" style="width: 4px;"></div><span>4px</span></div>
+                    <div class="space-item"><div class="space-box" style="width: 8px;"></div><span>8px</span></div>
+                    <div class="space-item"><div class="space-box" style="width: 12px;"></div><span>12px</span></div>
+                    <div class="space-item"><div class="space-box" style="width: 16px;"></div><span>16px</span></div>
+                    <div class="space-item"><div class="space-box" style="width: 24px;"></div><span>24px</span></div>
+                    <div class="space-item"><div class="space-box" style="width: 32px;"></div><span>32px</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
